@@ -14,6 +14,6 @@ Bio, information, and images of all characters
 
 Links and information about game creators/developers.
 
-[About the characters]: https://github.com/mockinbirddev/nanoren2022/wiki
+[About the characters]: https://github.com/mockinbirddev/nanoren2022/wiki/About-the-characters
 [About the developers]: https://github.com/mockinbirddev/nanoren2022/wiki
 [Story scripts]: https://github.com/mockinbirddev/nanoren2022/wiki
