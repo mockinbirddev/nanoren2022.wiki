@@ -8,7 +8,7 @@ Bio, information, and images of all characters
 
 ## [Story scripts]
 
- ⚠️ Spoiler alert! Completed story scripts of the story.
+☢️ Spoiler alert! Completed story scripts of the story.
 
 ## [About the developers]
 
